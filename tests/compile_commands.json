@@ -1,0 +1,20 @@
+[
+{
+  "directory": "/home/inmove/nvme1/SourceCodes/CUDA-Programs/tests/build",
+  "command": "/usr/bin/c++  -I/home/inmove/nvme1/SourceCodes/CUDA-Programs/tests/../include -I/usr/local/cuda-13.0/targets/x86_64-linux/include/cccl -isystem /usr/local/cuda-13.0/targets/x86_64-linux/include -std=gnu++23 -fopenmp -o CMakeFiles/cpusum.dir/cpusum.cc.o -c /home/inmove/nvme1/SourceCodes/CUDA-Programs/tests/cpusum.cc",
+  "file": "/home/inmove/nvme1/SourceCodes/CUDA-Programs/tests/cpusum.cc",
+  "output": "CMakeFiles/cpusum.dir/cpusum.cc.o"
+},
+{
+  "directory": "/home/inmove/nvme1/SourceCodes/CUDA-Programs/tests/build",
+  "command": "/usr/local/cuda-13.0/bin/nvcc -forward-unknown-to-host-compiler  --options-file CMakeFiles/gpusum_cuda.dir/includes_CUDA.rsp -std=c++20 \"--generate-code=arch=compute_120,code=[compute_120,sm_120]\" -x cu -c /home/inmove/nvme1/SourceCodes/CUDA-Programs/tests/gpusum_cuda.cc -o CMakeFiles/gpusum_cuda.dir/gpusum_cuda.cc.o",
+  "file": "/home/inmove/nvme1/SourceCodes/CUDA-Programs/tests/gpusum_cuda.cc",
+  "output": "CMakeFiles/gpusum_cuda.dir/gpusum_cuda.cc.o"
+},
+{
+  "directory": "/home/inmove/nvme1/SourceCodes/CUDA-Programs/tests/build",
+  "command": "/usr/bin/c++  -I/home/inmove/nvme1/SourceCodes/CUDA-Programs/tests/../include -I/usr/local/cuda-13.0/targets/x86_64-linux/include/cccl -isystem /usr/local/cuda-13.0/targets/x86_64-linux/include -std=gnu++23 -fopenmp -o CMakeFiles/ompsum.dir/ompsum.cc.o -c /home/inmove/nvme1/SourceCodes/CUDA-Programs/tests/ompsum.cc",
+  "file": "/home/inmove/nvme1/SourceCodes/CUDA-Programs/tests/ompsum.cc",
+  "output": "CMakeFiles/ompsum.dir/ompsum.cc.o"
+}
+]

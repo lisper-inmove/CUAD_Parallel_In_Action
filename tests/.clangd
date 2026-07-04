@@ -1,0 +1,30 @@
+CompileFlags:
+  Add:
+    - -fopenmp
+    - -I/usr/include/c++/13
+    - -I/usr/include/x86_64-linux-gnu/c++/13
+    - -I/usr/include/c++/13/backward
+    - -I/usr/lib/gcc/x86_64-linux-gnu/13/include
+    - -I/usr/local/include
+    - -I/usr/include/x86_64-linux-gnu
+    - -I/usr/include
+  Remove:
+    - "--options-file*"
+    - "-forward-unknown-to-host-compiler"
+    - "--generate-code=*"
+
+---
+
+If:
+  PathMatch: .*_cuda\.cc$
+CompileFlags:
+  Add:
+    - "-x"
+    - "cuda"
+    - "--cuda-path=/usr/local/cuda-13.0"
+    - "--no-cuda-version-check"
+    - "-I/usr/local/cuda-13.0/include"
+    - "-I/usr/local/cuda-13.0/include/cccl"
+    - "-I/home/inmove/nvme1/SourceCodes/CUDA-Programs/include"
+  Remove:
+    - "-x"
